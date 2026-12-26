@@ -8,7 +8,7 @@ cask "teyrin" do
   homepage "https://teyrin.app/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Teyrin.app"
 
