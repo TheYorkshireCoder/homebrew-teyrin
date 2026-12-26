@@ -1,19 +1,17 @@
 cask "teyrin" do
-  version "0.10.12"
-  sha256 "59d96617f6dfec6e3f5c8bccd073a75bc50740b7557ed3b4ef227ed8dbf12a8e"
+  arch arm: "arm64"
 
-  url "https://download.teyrin.app/Teyrin-#{version}-mac-arm64.dmg"
+  version "0.10.13"
+  sha256 "81f9ea92cf69423c695c43ee9f304e239e640700a6dfb05e8562301c8ffe24f0"
+
+  url "https://download.teyrin.app/Teyrin-#{version}-mac-#{arch}.dmg",
+      verified: "download.teyrin.app/"
   name "Teyrin"
-  desc "Apache-2.0 desktop AI workspace for documents, research and code"
+  desc "Personal AI workspace for documents, research and code"
   homepage "https://teyrin.app/"
 
-  livecheck do
-    url "https://download.teyrin.app/teyrin-mac-arm64.json"
-    regex(/\\"version\\":\\"(\d+(?:\.\d+)+)\\"/i)
-  end
-
   depends_on arch: :arm64
-  depends_on macos: :monterey
+  depends_on macos: ">= :ventura"
 
   app "Teyrin.app"
 
