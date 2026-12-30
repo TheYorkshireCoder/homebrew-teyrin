@@ -1,8 +1,8 @@
 cask "teyrin" do
   arch arm: "arm64"
 
-  version "0.10.29"
-  sha256 "8434869929264099619ab2ca08e87704c0a1a7fc6c6e6fc0ad6cb31197136e1f"
+  version "0.10.30"
+  sha256 "110e2bf043bc9f407f107897858ca629c8808c64ed92c91ed6c1a45095b99416"
 
   url "https://download.teyrin.app/Teyrin-#{version}-mac-#{arch}.dmg"
   name "Teyrin"
